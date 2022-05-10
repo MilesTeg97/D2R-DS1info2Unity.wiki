@@ -9,12 +9,13 @@ D2R's new 3D-Engine (referred here as D2RHD) gets visual info about non-gameobje
 ### Editors
 therefor for map editing you'll need to edit BOTH DS1 AND JSON files!
 #### WinDS1-Edit
-* for D2L(=.ds1-files) there's a very robust & feature-complete Map-Editor: WinDS1-Edit
-* * create simple walk/non-walk (think of it as tile-based "walkmesh") information
-* * edit D2L-objects (like interactable NPCs and dynamic elements like lamps, fire, mists)
+for D2L(=.ds1-files) there's a very robust & feature-complete Map-Editor: WinDS1-Edit
+* create simple walk/non-walk (think of it as tile-based "walkmesh") information
+* edit D2L-objects (like interactable NPCs and dynamic elements like lamps, fire, mists)
 #### Unity-Preset-Editor
-* for DR2HD mode(=.json-files) you'll need the Unity-Editor (without it your map area would be a black void)
-** see https://d2mods.info/forum/viewtopic.php?f=217&t=67238  &  https://github.com/pairofdocs/Unity-D2R-Scene-Editor for more info
+for DR2HD mode(=.json-files) you'll need the Unity-Editor (without it your map area would be a black void)
+* NOTE: this editor is still in early development and hasn't been tested.
+* see https://d2mods.info/forum/viewtopic.php?f=217&t=67238  &  https://github.com/pairofdocs/Unity-D2R-Scene-Editor for more info
 
 
 ### Units, scale, axis
