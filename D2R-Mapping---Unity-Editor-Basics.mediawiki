@@ -1,7 +1,10 @@
 ### Diablo 2 & D2R
-* Diablo 2 (released in 2000, aka "legacy" or short **D2L**) stores most of it's level data in binary encoded DS1 files
-* D2R (2021) still uses this information for it's classic-mode
-* D2R's new 3D-Engine (referred here as D2RHD) gets visual info about non-gameobjects (=most non-interactive elements) from .json files (found in it's **\data\hd**-folder)
+* Diablo 2 (2000)
+Diablo 2 (aka "legacy" or short **D2L**) stores most of it's level data in binary encoded DS1 files
+* D2R (2021)
+Diablo 2 Ressurection still uses this information for it's classic-mode. 
+
+D2R's new 3D-Engine (referred here as D2RHD) gets visual info about non-gameobjects (=most non-interactive elements) from .json files (found in it's **\data\hd**-folder)
 
 ### Editors
 therefor for map editing you'll need to edit BOTH DS1 AND JSON files!
