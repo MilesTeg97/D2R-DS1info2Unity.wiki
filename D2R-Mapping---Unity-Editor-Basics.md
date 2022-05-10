@@ -21,8 +21,8 @@ for DR2HD mode(=.json-files) you'll need the Unity-Editor (without it your map a
 ### Units, scale, axis
 * XYZ-axis note: **Y-axis ** is used as 3D dimension (height, up&down)
 * units scale (no 3D):
-* * Tiles: 1 tile in WinDS1-Edit = 10 units in unity
-
+* * Tiles: 1 tile in WinDS1-Edit = 10 units in UnityEditor
+* * Objects: 1 "objecttile" WinDS1-Edit (in object mode) = 2 units in UnityEditor
 ### 3D-elements
 * 3D-elements (like stairs) will distort imported DS1-reference elements (nojump/nowalk cubes, game-objects indicators)
 * you'll need to adjust imported DS1-reference elements for every 3D-height you want to work on
