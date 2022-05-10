@@ -14,7 +14,7 @@ for D2L(=.ds1-files) there's a very robust & feature-complete Map-Editor: WinDS1
 * edit D2L-objects (like interactable NPCs and dynamic elements like lamps, fire, mists)
 #### Unity-Preset-Editor
 for DR2HD mode(=.json-files) you'll need the Unity-Editor (without it your map area would be a black void)
-* the Unity Editor itself gets used for various professional games and is pretty stable
+* the Unity Editor itself is pretty stable and various professional game companies use it
 * BUT: Unity-Preset-Editor (=the plugin/script used to load & save .jsons) is still in early development and hasn't been tested.
 ** see https://d2mods.info/forum/viewtopic.php?f=217&t=67238  &  https://github.com/pairofdocs/Unity-D2R-Scene-Editor for more info
 
